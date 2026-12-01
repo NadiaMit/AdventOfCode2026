@@ -21,14 +21,14 @@ def solve(data):
     
     # Solve puzzle here
     data = [int(x) for x in data]
-    counts = Counter(data)
+    most_common = Counter(data).most_common()
     
     # part 1
-    top_3 = counts.most_common(3)
+    top_3 = most_common[:3]
     result_part_1 = math.prod([x for x, _ in top_3])
     
     # part 2
-    last_3 = counts.most_common()[:-3-1:-1]
+    last_3 = most_common[:-3-1:-1]
     result_part_2 = math.prod([x for x, _ in last_3])
     
     return result_part_1, result_part_2
