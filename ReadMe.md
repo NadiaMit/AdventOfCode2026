@@ -1,7 +1,7 @@
 <!-- Progress badges to show the progress of the 2026 solutions -->
 
-![](https://img.shields.io/badge/stars_⭐-0-yellow)
-![](https://img.shields.io/badge/days_completed_📅-0-blue)
+![](https://img.shields.io/badge/stars_⭐-2-yellow)
+![](https://img.shields.io/badge/days_completed_📅-1-blue)
 ![](https://img.shields.io/badge/days_half_completed_🌗-0-white)
 
 # Advent of Code 2026 in Python [![Python](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
@@ -15,6 +15,8 @@ Solutions for Advent of Code 2026, with each puzzle kept as a small standalone s
 <!-- Template for each day:
 - Day X - [Puzzle name](https://adventofcode.com/2026/day/X): ⭐⭐
 -->
+
+- Day 1 - [Dusty Shed](https://adventofcode.com/2026/day/1): ⭐⭐
 
 ## Setup
 
