@@ -7,6 +7,7 @@
 # Advent of Code 2026 in Python [![Python](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
 
 Solutions for Advent of Code 2026, with each puzzle kept as a small standalone script.
+I solved the puzzles myself without any AI Agents.
 
 <!-- Progress display with completed puzzle days and links with the earned stars -->
 
