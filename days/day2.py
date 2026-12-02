@@ -23,22 +23,37 @@ dist = {
 
 total = 6
 
+def get_distance(start, goal):
+    result = goal - start
+    if start >= goal:
+        result += total
+    return result
+
 def solve(data):
     """Return both puzzle answers from one shared input pass."""
     result_part_1 = 0
     result_part_2 = 0
     
+    # Solve puzzle here
+    program = data[0]
     start = dist['r']
     
-    # Solve puzzle here
-    for x in data[0]:
+    for x in program:
         goal = dist[x]
         
-        result_part_1 += goal - start
-        if start >= goal:
-            result_part_1 += total
-            
+        result_part_1 += get_distance(start, goal)
         start = goal
+
+    curr = 'r'
+    for val in ['r', 'v', 'b', 'g', 'y', 'o']:
+        count = program.count(val)
+        distance = get_distance(dist[curr], dist[val])
+        
+        if count == 0:
+            continue
+        
+        result_part_2 += distance + ((count - 1) * total)
+        curr = val
     
     return result_part_1, result_part_2
 
@@ -53,7 +68,7 @@ def run_and_print(day, input_data):
     # print the results
     print(f"--- Day {day}: ---")
     print(f"Part 1: {result_part_1}") # 3546
-    print(f"Part 2: {result_part_2}")
+    print(f"Part 2: {result_part_2}") # 5761
     print(f"Duration: {time_taken:.6f} seconds")
 
 if __name__ == "__main__":
