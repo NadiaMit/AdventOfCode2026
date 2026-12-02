@@ -11,7 +11,7 @@ I solved the puzzles myself without any AI Agents.
 
 <!-- Progress display with completed puzzle days and links with the earned stars -->
 
-## My Progress 0/24⭐
+## My Progress 4/24⭐
 
 <!-- Template for each day:
 - Day X - [Puzzle name](https://adventofcode.com/2026/day/X): ⭐⭐
