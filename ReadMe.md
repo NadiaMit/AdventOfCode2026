@@ -1,8 +1,8 @@
 <!-- Progress badges to show the progress of the 2026 solutions -->
 
-![](https://img.shields.io/badge/stars_⭐-4-yellow)
+![](https://img.shields.io/badge/stars_⭐-5-yellow)
 ![](https://img.shields.io/badge/days_completed_📅-2-blue)
-![](https://img.shields.io/badge/days_half_completed_🌗-0-white)
+![](https://img.shields.io/badge/days_half_completed_🌗-1-white)
 
 # Advent of Code 2026 in Python [![Python](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
 
@@ -11,7 +11,7 @@ I solved the puzzles myself without any AI Agents.
 
 <!-- Progress display with completed puzzle days and links with the earned stars -->
 
-## My Progress 4/24⭐
+## My Progress 5/24⭐
 
 <!-- Template for each day:
 - Day X - [Puzzle name](https://adventofcode.com/2026/day/X): ⭐⭐
@@ -19,6 +19,7 @@ I solved the puzzles myself without any AI Agents.
 
 - Day 1 - [Dusty Shed](https://adventofcode.com/2026/day/1): ⭐⭐
 - Day 2 - [Fulminating Farmland](https://adventofcode.com/2026/day/2): ⭐⭐
+- Day 3 - [Foggy Forest](https://adventofcode.com/2026/day/3): ⭐
 
 ## Setup
 
