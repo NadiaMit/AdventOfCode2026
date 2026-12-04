@@ -13,6 +13,15 @@ def print_map(input_map: list[list[object]]):
         result += "".join(str(cell) for cell in row) + "\n"
     print(result)
 
+def print_bool_map(input_map: list[list[bool]]):
+    """Print a map."""
+    result = ""
+    for row in input_map:
+        for cell in row:
+            result += "1" if cell else "0"
+        result += "\n"
+    print(result)
+
 
 def euclidean_distance_2d(pos_1, pos_2):
     """Calculate the Euclidean distance between two 2D points."""
