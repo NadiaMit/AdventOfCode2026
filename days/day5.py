@@ -78,6 +78,46 @@ def solve(data):
             
     result_part_1 = sum(distinct_numbers)
     
+    
+    # clean out the combinations
+    clean_combinations = {}
+    for combo, value in button_combinations.items():
+        if combo.count(" ") < 2:
+            continue
+        if value >= 10_000 or value <= 0:
+            continue
+        if combo.startswith("[oct]") or combo.startswith("[bksp]"):
+            continue
+        
+        # needs to start with [A] or [A->B] otherwise combination can be remade with other buttons
+        match = re.match(r"\[(\d)\]", combo.split(" ")[0])
+        if not match:
+            match = re.match(r"\[(\d)->(\d)\]", combo.split(" ")[0])
+            if not match or match.group(1) != "0":
+                continue
+            
+        
+        clean_combinations[combo] = value
+
+    # keep on going until we have no more combinations to process
+    while len(clean_combinations.keys()) > 0:
+        new_combinations = {}
+        
+        for combo, value in clean_combinations.items():
+            for button in buttons:
+                new_combo = combo + " " + button
+                new_value = press_button(value, button)
+                
+                if new_value in distinct_numbers or new_value >= 10_000 or new_value <= 0:
+                    continue
+                
+                distinct_numbers.add(new_value)
+                new_combinations[new_combo] = new_value
+            
+        clean_combinations = new_combinations
+    
+    result_part_2 = sum(distinct_numbers)
+    
     return result_part_1, result_part_2
 
 
@@ -91,7 +131,7 @@ def run_and_print(day, input_data):
     # print the results
     print(f"--- Day {day}: ---")
     print(f"Part 1: {result_part_1}") # 17661
-    print(f"Part 2: {result_part_2}")
+    print(f"Part 2: {result_part_2}") # 42533537
     print(f"Duration: {time_taken:.6f} seconds")
 
 if __name__ == "__main__":
