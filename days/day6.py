@@ -1,9 +1,11 @@
 import sys
 import time
+from copy import deepcopy
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from helpers.day_helpers import get_current_day, read_input
+from helpers.logic_helpers import print_map
 
 # constants for input reading, change if other setup is needed
 SPLIT_LINES=True
@@ -27,7 +29,7 @@ def solve(data):
         for c in connected:
             id_connections.setdefault(c, []).append(curr_id)
     
-    removable_ids = id_connections.copy()
+    removable_ids = deepcopy(id_connections)
     while len(removable_ids.keys()) > 1:
         removed_ids = []
         for curr_id in list(removable_ids.keys()):
@@ -44,6 +46,7 @@ def solve(data):
             
 
     result_part_1 = list(removable_ids.keys())[0]
+    
     return result_part_1, result_part_2
 
 
