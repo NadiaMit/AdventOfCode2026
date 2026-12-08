@@ -1,7 +1,7 @@
 <!-- Progress badges to show the progress of the 2026 solutions -->
 
-![](https://img.shields.io/badge/stars_⭐-9-yellow)
-![](https://img.shields.io/badge/days_completed_📅-4-blue)
+![](https://img.shields.io/badge/stars_⭐-11-yellow)
+![](https://img.shields.io/badge/days_completed_📅-5-blue)
 ![](https://img.shields.io/badge/days_half_completed_🌗-1-white)
 
 # Advent of Code 2026 in Python [![Python](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
@@ -10,7 +10,7 @@ Solutions for Advent of Code 2026, with each puzzle kept as a small standalone s
 
 <!-- Progress display with completed puzzle days and links with the earned stars -->
 
-## My Progress 9/24⭐
+## My Progress 11/24⭐
 
 <!-- Template for each day:
 - Day X - [Puzzle name](https://adventofcode.com/2026/day/X): ⭐⭐
@@ -22,6 +22,8 @@ Solutions for Advent of Code 2026, with each puzzle kept as a small standalone s
 - ...
 - Day 5 - [Rhythmic Factory](https://adventofcode.com/2026/day/5): ⭐⭐
 - Day 6 - [Obscured Airfield](https://adventofcode.com/2026/day/6): ⭐
+- ...
+- Day 8 - [Word Pass](https://adventofcode.com/2026/day/8): ⭐⭐
 
 ## Setup
 
